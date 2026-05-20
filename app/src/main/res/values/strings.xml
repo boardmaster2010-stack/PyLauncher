@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PyLauncher</string>
+    <string name="select_file">Datei auswählen</string>
+    <string name="run">▶ Ausführen</string>
+    <string name="stop">⏹ Stop</string>
+    <string name="clear">Leeren</string>
+    <string name="no_file">Keine Datei ausgewählt</string>
+    <string name="termux_not_found">Termux ist nicht installiert.\nBitte Termux aus F-Droid installieren.</string>
+    <string name="permission_denied">Berechtigung verweigert</string>
+    <string name="running">Wird ausgeführt…</string>
+    <string name="done">Fertig</string>
+    <string name="recent_files">Zuletzt verwendet</string>
+    <string name="no_recent">Noch keine Dateien ausgeführt</string>
+    <string name="open_in_termux">In Termux öffnen</string>
+    <string name="copy_output">Ausgabe kopieren</string>
+    <string name="share_output">Ausgabe teilen</string>
+    <string name="termux_setup_title">Termux einrichten</string>
+    <string name="termux_setup_msg">Damit PyLauncher Skripte ausführen kann, müssen in Termux einmalig diese Befehle ausgeführt werden:\n\n1. Termux öffnen\n2. Folgendes eingeben:\n\npkg update\npkg install python\ntermux-setup-storage\n\nDanach Termux schließen und hier zurückkehren.</string>
+    <string name="got_it">Verstanden</string>
+    <string name="args_hint">Argumente (optional, z.B. arg1 arg2)</string>
+</resources>

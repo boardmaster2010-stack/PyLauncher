@@ -1,0 +1,18 @@
+# Build outputs
+build/
+.gradle/
+*.apk
+*.aab
+*.keystore
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle wrapper cache (JAR wird von GitHub Actions geladen)
+!gradle/wrapper/gradle-wrapper.properties

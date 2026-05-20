@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/RecentItem"
+    android:layout_marginBottom="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:text="🐍"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginEnd="10dp"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_recent_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:fontFamily="monospace"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:ellipsize="middle"/>
+
+            <TextView
+                android:id="@+id/tv_recent_path"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_muted"
+                android:textSize="10sp"
+                android:fontFamily="monospace"
+                android:singleLine="true"
+                android:ellipsize="start"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tv_recent_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_muted"
+                android:textSize="9sp"
+                android:fontFamily="monospace"
+                android:layout_marginTop="1dp"/>
+        </LinearLayout>
+
+        <!-- Run direct -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_recent_run"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:text="▶"
+            android:textColor="@color/accent"
+            android:textSize="16sp"
+            android:minWidth="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"/>
+
+        <!-- Remove from history -->
+        <ImageButton
+            android:id="@+id/btn_recent_remove"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:tint="@color/text_muted"
+            android:contentDescription="Entfernen"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

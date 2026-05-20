@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_0">#070710</color>
+    <color name="bg_1">#0d0d1a</color>
+    <color name="bg_2">#12121f</color>
+    <color name="bg_3">#1a1a2e</color>
+    <color name="bg_card">#111120</color>
+
+    <!-- Accent -->
+    <color name="accent">#00ffaa</color>
+    <color name="accent_dim">#00cc88</color>
+    <color name="accent_muted">#0d2e22</color>
+    <color name="purple">#a855f7</color>
+    <color name="purple_muted">#1e0d2e</color>
+
+    <!-- Text -->
+    <color name="text_primary">#f0f0ff</color>
+    <color name="text_secondary">#9999cc</color>
+    <color name="text_muted">#55557a</color>
+    <color name="text_on_accent">#070710</color>
+
+    <!-- Status -->
+    <color name="success">#22c55e</color>
+    <color name="error">#ef4444</color>
+    <color name="warning">#f59e0b</color>
+
+    <!-- Terminal -->
+    <color name="term_bg">#050510</color>
+    <color name="term_text">#c0ffc0</color>
+    <color name="term_error">#ff6060</color>
+    <color name="term_system">#a855f7</color>
+
+    <!-- Borders -->
+    <color name="border">#1e1e3a</color>
+    <color name="border_light">#2a2a4a</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#99000000</color>
+</resources>
